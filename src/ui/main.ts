@@ -8,7 +8,7 @@ import { loadItems } from "../data/store";
 // import { saveItems } from "../data/store";
 
 // ผู้ยืมของแอปนี้
-const USER_ID = "ก้อง";
+const USER_ID = "แคน";
 
 // ---------- หา element ----------
 // querySelector อาจได้ null และได้ type กว้าง ๆ เป็น Element
